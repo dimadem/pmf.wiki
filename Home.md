@@ -23,7 +23,7 @@
 ![schema_@](https://user-images.githubusercontent.com/50800563/213713477-1d2513fc-64bc-4b21-b013-a521393c16aa.png)
 
  
-# мини техническое описание
+# техническое описание
 
 
 ### ФРОНТ
